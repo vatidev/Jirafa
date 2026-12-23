@@ -16,8 +16,8 @@ Go to https://skinscatalog.com, click **Paste collection data** and press Ctrl+V
 
 ![Paste collection data on skinscatalog.com](images/2-paste.png)
 
-## 3. Done
+## 3. Done, yay! 🎉🦒
 
-The skins you own now say **Owned**, and you can filter by the ones you're missing.
+The skins you own now say **Owned**, and you can filter by the ones you're missing ✨💖
 
 ![Your collection on Skins Catalog](images/3-done.png)
