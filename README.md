@@ -2,7 +2,7 @@
 
 # Jirafa
 
-Exports the League of Legends skins you own so you can see your collection on [Skins Catalog](https://skinscatalog.com/).
+Exports the League of Legends skins you own so you can see your collection.
 
 ## 1. Export your skins
 
