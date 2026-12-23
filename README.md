@@ -6,7 +6,7 @@ Exports the League of Legends skins you own so you can see your collection on [S
 
 ## 1. Export your skins
 
-Download [jirafa.bat](https://github.com/vatidev/Jirafa/raw/main/jirafa.bat), open League of Legends, log in and double-click it. Your skins get copied to the clipboard.
+Download jirafa.bat, open League of Legends, log in and double-click it. Your skins get copied to the clipboard.
 
 ![Jirafa copies your skins to the clipboard](images/1-export.png)
 
